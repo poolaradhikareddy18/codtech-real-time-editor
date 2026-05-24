@@ -1,0 +1,40 @@
+# Real-Time Collaborative Document Editor
+
+## Internship Task
+This project was developed as part of the CODTECH Internship Task 3.
+
+## Project Description
+A real-time collaborative document editor where multiple users can edit text simultaneously using Socket.IO.
+
+## Technologies Used
+- React.js
+- Node.js
+- Express.js
+- Socket.IO
+
+## Features
+- Real-time text synchronization
+- Frontend and backend integration
+- Multi-user collaboration
+
+## Folder Structure
+
+codtech-task3
+│
+├── frontend
+├── backend
+
+## Run Frontend
+
+cd frontend
+npm install
+npm run dev
+
+## Run Backend
+
+cd backend
+npm install
+node server.js
+
+## Author
+Poola Radhika
